@@ -1,0 +1,11 @@
+CONFIG_ESP_TASK_WDT_EN=n
+# The Freenove ESP32-WROVER CAM board (classic ESP32) has QUAD
+# PSRAM and 4 MB flash.
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_QUAD=y
+CONFIG_SPIRAM_MEMTEST=n
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+# 4 MB factory app partition (board flash is 4 MB; the MP3 decoder
+# component pushes the app close to the default 1 MB partition).
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_FILENAME="partitions.csv"
